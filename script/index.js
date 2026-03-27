@@ -54,7 +54,7 @@ const displayWordDetails = (word) => {
     console.log(word)
     const detailsBox = document.getElementById("details-container")
     detailsBox.innerHTML = `
-    <div class="">
+        <div class="">
             <h2 class="text-2xl font-bold">${word.word} (<i class="fa-solid fa-microphone-lines"></i> :${word.pronunciation})</h2>
         </div>
         <div class="">
